@@ -116,8 +116,28 @@ A foundational researcher with Computer Science BSc - University of London with 
 </p>
 <br clear="both" />
 
+<!-- 
+* [Physics-Informed Diffusion Model for Generating Synthetic Extreme Rare Weather Events Data](https://arxiv.org/abs/2603.06782) — a physics-informed diffusion model based on the Context-UNet architecture to generate synthetic, multi-spectral satellite imagery of extreme weather events with scalability. <a href="https://arxiv.org/abs/2603.06782"><img src="https://img.shields.io/badge/arXiv-2603.06782-B31B1B?style=flat-square" align="right" /></a> -->
 
-* [Physics-Informed Diffusion Model for Generating Synthetic Extreme Rare Weather Events Data](https://arxiv.org/abs/2603.06782) — a physics-informed diffusion model based on the Context-UNet architecture to generate synthetic, multi-spectral satellite imagery of extreme weather events with scalability. <a href="https://arxiv.org/abs/2603.06782"><img src="https://img.shields.io/badge/arXiv-2603.06782-B31B1B?style=flat-square" align="right" /></a>
+
+<table>
+  <tr>
+    <td width="70" align="center" valign="top">
+      <a href="https://link.springer.com/book/9783032422606">
+        <img src="https://media.springernature.com/w316/springer-static/cover-hires/book/978-3-032-42260-6" alt="Springer Volume Cover" width="55" />
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://link.springer.com/book/9783032422606"><strong>Physics-Informed Diffusion Model for Generating Synthetic Extreme Rare Weather Events Data</strong></a>
+      <a href="https://arxiv.org/abs/2603.06782"><img src="https://img.shields.io/badge/arXiv-2603.06782-B31B1B?style=flat-square" align="right" /></a>
+      <br />
+      A physics-informed diffusion model based on the Context-UNet architecture to generate synthetic, multi-spectral satellite imagery of extreme weather events with scalability - <em>Published in <a href="https://link.springer.com/book/9783032422606">Springer (ISBN: 978-3-032-42260-6)</a></em> · <a href="https://arxiv.org/abs/2603.06782">Read Preprint</a>
+      <br />
+  </tr>
+</table>
+
+
+
 
 <!--
 ## Selected Projects
@@ -158,8 +178,13 @@ A foundational researcher with Computer Science BSc - University of London with 
     <a href="https://github.com/MarawanYakout/MarcoPolo" target="_blank" rel="noreferrer">MarcoPolo</a>: Fastest Most efficient way to get Books or Web Scrape to Download [PDF, Img, Videos] from any site on the internet With Ability to integrate with AI Agents.
     <br clear="all"> 
   </li>
+</ul>
+<h3 align="left">Computer Science Hub</h3>
   
-[Zettlekasten - Knowledge Hub](https://github.com/MarawanYakout/Zettlekasten)
+- [Zettlekasten - Knowledge Hub](https://github.com/MarawanYakout/Zettlekasten) - Collecting every good open source of knowledge to learn computer science, math related topics.
+- I Use Arch BTW [<img src="https://raw.githubusercontent.com/Raymo111/Raymo111/master/socials/arch.svg" height="30em" align="center" alt="Arch Linux Logo" title="Arch Linux Logo"/>](https://archlinux.org/) Here are my configs [ArchConfigs](https://github.com/MarawanYakout/ArchConfigs)
+
+
 
 </ul>
 
