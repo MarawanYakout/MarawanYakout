@@ -120,6 +120,7 @@ A foundational researcher with Computer Science BSc - University of London with 
 * [Physics-Informed Diffusion Model for Generating Synthetic Extreme Rare Weather Events Data](https://arxiv.org/abs/2603.06782) — a physics-informed diffusion model based on the Context-UNet architecture to generate synthetic, multi-spectral satellite imagery of extreme weather events with scalability. <a href="https://arxiv.org/abs/2603.06782"><img src="https://img.shields.io/badge/arXiv-2603.06782-B31B1B?style=flat-square" align="right" /></a> -->
 
 
+
 <table>
   <tr>
     <td width="70" align="center" valign="top">
@@ -128,13 +129,14 @@ A foundational researcher with Computer Science BSc - University of London with 
       </a>
     </td>
     <td valign="top">
-      <a href="https://link.springer.com/book/9783032422606"><strong>Physics-Informed Diffusion Model for Generating Synthetic Extreme Rare Weather Events Data</strong></a>
       <a href="https://arxiv.org/abs/2603.06782"><img src="https://img.shields.io/badge/arXiv-2603.06782-B31B1B?style=flat-square" align="right" /></a>
+      <a href="https://link.springer.com/book/9783032422606"><strong>Physics-Informed Diffusion Model for Generating Synthetic Extreme Rare Weather Events Data</strong></a>
       <br />
       A physics-informed diffusion model based on the Context-UNet architecture to generate synthetic, multi-spectral satellite imagery of extreme weather events with scalability - <em>Published in <a href="https://link.springer.com/book/9783032422606">Springer (ISBN: 978-3-032-42260-6)</a></em> · <a href="https://arxiv.org/abs/2603.06782">Read Preprint</a>
     </td>
   </tr>
 </table>
+
 
 
 
