@@ -132,9 +132,10 @@ A foundational researcher with Computer Science BSc - University of London with 
       <a href="https://arxiv.org/abs/2603.06782"><img src="https://img.shields.io/badge/arXiv-2603.06782-B31B1B?style=flat-square" align="right" /></a>
       <br />
       A physics-informed diffusion model based on the Context-UNet architecture to generate synthetic, multi-spectral satellite imagery of extreme weather events with scalability - <em>Published in <a href="https://link.springer.com/book/9783032422606">Springer (ISBN: 978-3-032-42260-6)</a></em> · <a href="https://arxiv.org/abs/2603.06782">Read Preprint</a>
-      <br />
+    </td>
   </tr>
 </table>
+
 
 
 
