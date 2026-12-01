@@ -176,7 +176,7 @@ A foundational researcher with Computer Science BSc - University of London with 
 </ul>
 <h3 align="left">Computer Science Hub</h3>
   
-- [Zettlekasten - Knowledge Hub](https://github.com/MarawanYakout/Zettlekasten) - Collecting every good open source of knowledge to learn computer science, math related topics.
+- [Zettlekasten - Knowledge Hub](https://github.com/MarawanYakout/Zettlekasten) - Open source collection of knowledge to learn computer science, math related topics.
 - I Use Arch BTW [<img src="https://raw.githubusercontent.com/Raymo111/Raymo111/master/socials/arch.svg" height="30em" align="center" alt="Arch Linux Logo" title="Arch Linux Logo"/>](https://archlinux.org/) Here are my configs [ArchConfigs](https://github.com/MarawanYakout/ArchConfigs)
 
 
