@@ -131,8 +131,17 @@ A foundational researcher with Computer Science BSc - University of London with 
       <em>Published&nbsp;in&nbsp;<a href="https://link.springer.com/book/9783032422606">Springer&nbsp;(ISBN:&nbsp;978&#8209;3&#8209;032&#8209;42260&#8209;6)</a></em>&nbsp;·&nbsp;<a href="https://arxiv.org/abs/2603.06782">Read&nbsp;Preprint</a>
     </td>
   </tr>
+    <tr>
+    <td valign="top">
+      <a href="https://arxiv.org/abs/2612.45247"><strong>Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG</strong></a>
+      <br />
+      A Rust-based hybrid RAG engine that answers questions from documents and SQL data together, using a local router and concurrent model calls to cut response time.
+      <br />
+      <a href="https://arxiv.org/abs/2612.45247"><img src="https://img.shields.io/badge/arXiv-2612.45247-B31B1B?style=flat-square" align="right" /></a>
+      <em>Preprint&nbsp;on&nbsp;<a href="https://arxiv.org/abs/2612.45247">arXiv&nbsp;(December&nbsp;2026)</a></em>&nbsp;·&nbsp;<a href="https://arxiv.org/pdf/2612.45247">Read&nbsp;Preprint</a>
+    </td>
+  </tr>
 </table>
-
 
 <!--
 ## Selected Projects
